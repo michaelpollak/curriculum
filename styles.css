@@ -1,0 +1,36 @@
+.path-mod-curriculum .fa, .far {
+  padding:2px;
+  font-size: large;
+}
+.path-mod-curriculum .text-green {
+  color: #00a65a !important;
+}
+.path-mod-curriculum .text-orange {
+  color: #fd7e14 !important;
+}
+.path-mod-curriculum .text-red {
+  color: #dd4b39 !important;
+}
+.path-mod-curriculum .text-gray {
+  color: #d2d6de !important;
+}
+
+.path-mod-curriculum .card {
+  flex: 0 0 auto !important;
+}
+
+.path-mod-curriculum .bereich {
+  width: 200px; 
+  height: 200px;
+  padding: 1rem;
+}
+
+.path-mod-curriculum .baustein {
+  width: 200px; height: 200px; padding: 10px; overflow: hidden; position: relative;
+}
+
+.path-mod-curriculum .ampel {
+    position: absolute;
+    left: 10px;
+    bottom: 12px;
+}

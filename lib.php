@@ -154,7 +154,7 @@ function curriculum_get_kanbans($common_name) {
  * @return array of applicable elements.
  */
 function curriculum_get_kanbanlink($id, $title, $editable = 'false') {
-    return curriculum_get_data(curriculum_get_token(), "v1/moodle/kanbanLink?id=$id&title=$title&editable=$editable");
+    return curriculum_get_data(curriculum_get_token(), "v1/moodle/kanbanLink?id=$id&title=" . urlencode($title) . "&editable=$editable");
 }
 
 /**
@@ -239,6 +239,7 @@ function curriculum_get_data($token, $postfix) {
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 
     $result = curl_exec($ch);
+
     curl_close($ch);
     return json_decode($result);
 }

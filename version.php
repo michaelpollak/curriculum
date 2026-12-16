@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'mod_curriculum';
-$plugin->release = '1.8';
-$plugin->version = 2026120701;
+$plugin->release = '2';
+$plugin->version = 2026121600;
 $plugin->requires = 2021051700;
 $plugin->maturity = MATURITY_STABLE;
